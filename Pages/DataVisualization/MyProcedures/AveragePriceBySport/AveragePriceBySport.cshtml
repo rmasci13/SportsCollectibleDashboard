@@ -1,0 +1,44 @@
+﻿@page
+@model ProjectMasciRobert.Pages.DataVisualization.MyProcedures.AveragePriceBySport.SpAveragePriceBySportModel
+@{
+	Layout = "~/Pages/Shared/_ChartsLayout.cshtml";
+	ViewData["Title"] = "Average Price By Sport Chart";
+}
+
+<h1>
+	Average Price Chart for: <span class="highlight-text"> @ViewData["SelectedSport"]</span>
+</h1>
+<br />
+<br />
+<form class="form-horizontal" method="post">
+	<div class="form-group row align-items-center justify-content-center">
+		<div class="col-auto">
+			<label for="selectedSport" class="control-label col-auto">Select Sport:</label>
+		</div>
+		<div class="col-auto">
+			<select id="selectedSport" name="mySport" class="form-control">
+				<option value="">All Sports</option>
+				<option value="Baseball">Baseball</option>
+				<option value="Basketball">Basketball</option>
+				<option value="Football">Football</option>
+			</select>
+		</div>
+		<div class="col-auto">
+			<button type="submit" class="btn btn-primary">Generate Chart</button>
+		</div>
+	</div>
+</form>
+
+<div class="outer-container">
+	<div id="average-price-by-sport-chart-div">
+	</div>
+</div>
+
+
+<!-- Hidden div to store data for the chart -->
+<div id="averagePriceBySportData" style="display:none">
+@foreach (var item in Model.SpAveragePriceBySport)
+{
+	@($"['{item.CollectibleType}', {item.AvgPrice}],")
+}
+</div>

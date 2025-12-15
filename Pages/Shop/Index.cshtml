@@ -1,0 +1,55 @@
+﻿@page
+@model ProjectMasciRobert.Pages.Shop.IndexModel
+
+@{
+    ViewData["Title"] = "Shops";
+	Layout = "~/Pages/Shared/_CRUDLayout.cshtml";
+}
+
+<h1>Shops</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+</p>
+<table class="table table-hover table-striped table-bordered">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.TblShop[0].ShopName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TblShop[0].ShopAddress)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TblShop[0].ShopCity)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TblShop[0].ShopState)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.TblShop) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.ShopName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ShopAddress)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ShopCity)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ShopState)
+            </td>
+            <td>
+                <a asp-page="./Edit" asp-route-id="@item.ShopId">Edit</a> |
+                <a asp-page="./Details" asp-route-id="@item.ShopId">Details</a> |
+                <a asp-page="./Delete" asp-route-id="@item.ShopId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

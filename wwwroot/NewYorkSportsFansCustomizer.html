@@ -1,0 +1,120 @@
+<html>
+<head>
+    <title>New York Sports Fans Fun!</title>
+    <link rel="stylesheet" href="css/NYstyles.css">
+    <script src="js/NYscript.js"></script>
+</head>
+<body>
+    <div class="header">
+        <h1>Choose your favorite New York sports teams!</h1>
+    </div>
+    <!-- Four Major Sports Div-->
+    <div class="outer-container">
+        <div class="message-container">
+            <h2>Which of the four major sports is your favorite?</h2>
+            <input type="radio" name="favorite-sport" id="baseball" value="Baseball" onchange="handleFavoriteSport(this)" />
+            <label for="baseball">Baseball</label>
+            <input type="radio" name="favorite-sport" id="basketball" value="Basketball" onchange="handleFavoriteSport(this)" />
+            <label for="basketball">Basketball</label>
+            <input type="radio" name="favorite-sport" id="football" value="Football" onchange="handleFavoriteSport(this)" />
+            <label for="football">Football</label>
+            <input type="radio" name="favorite-sport" id="hockey" value="Hockey" onchange="handleFavoriteSport(this)" />
+            <label for="hockey">Hockey</label>
+            <br />
+            <!-- P tag that will contain the message based on favorite sport and team -->
+            <p id="favorite-sport-message-container"></p>
+        </div>
+    </div>
+    <div class="container">
+        <!-- Baseball Team Selection Container -->
+        <div id="mlb" class="box">
+            <h1 class="sport-header">MLB</h1>
+            <div class="two-team-options-container">
+                <button class="team-option" onClick="handleTeamButtonClick(this, 'yankeesLogo')">Yankees</button>
+                <button class="team-option" onClick="handleTeamButtonClick(this, 'metsLogo')">Mets</button>
+            </div>
+            <!-- Team logo's initially hidden and revealed based on button click -->
+            <div class="selected-team-container">
+                <h2>Your Selection:</h2>
+                <div id="yankeesLogo" class="selected-team">
+                    <img id="Yankees" class="team-logo" src="./images/New_York_Yankees.png" alt="Yankees Logo">
+                </div>
+                <div id="metsLogo" class="selected-team">
+                    <img id="Mets" class="team-logo" src="./images/New_York_Mets.png" alt="Mets Logo">
+                </div>
+            </div>
+        </div>
+        <!-- Basketball Team Selection Container -->
+        <div id="nba" class="box">
+            <h1 class="sport-header">NBA</h1>
+            <div class="two-team-options-container">
+                <button class="team-option" onClick="handleTeamButtonClick(this, 'knicksLogo')">Knicks</button>
+                <button class="team-option" onClick="handleTeamButtonClick(this, 'netsLogo')">Nets</button>
+            </div>
+            <!-- Team logo's initially hidden and revealed based on button click -->
+            <div class="selected-team-container">
+                <h2>Your Selection:</h2>
+                <div id="knicksLogo" class="selected-team">
+                    <img id="Knicks" class="team-logo" src="./images/New_York_Knicks.png" alt="Knicks Logo">
+                </div>
+                <div id="netsLogo" class="selected-team">
+                    <img id="Nets" class="team-logo" src="./images/Brooklyn_Nets.png" alt="Nets Logo">
+                </div>
+            </div>
+        </div>
+        <!-- Football Team Selection Container -->
+        <div id="nfl" class="box">
+            <h1 class="sport-header">NFL</h1>
+            <div class="three-team-options-container">
+                <button class="team-option" onClick="handleTeamButtonClick(this, 'giantsLogo')">Giants</button>
+                <button class="team-option" onClick="handleTeamButtonClick(this, 'jetsLogo')">Jets</button>
+                <button class="team-option" onClick="handleTeamButtonClick(this, 'billsLogo')">Bills</button>
+            </div>
+            <!-- Team logo's initially hidden and revealed based on button click -->
+            <div class="selected-team-container">
+                <h2>Your Selection:</h2>
+                <div id="giantsLogo" class="selected-team">
+                    <img id="Giants" class="team-logo" src="./images/New_York_Giants.png" alt="Giants Logo">
+                </div>
+                <div id="jetsLogo" class="selected-team">
+                    <img id="Jets" class="team-logo" src="./images/New_York_Jets.png" alt="Jets Logo">
+                </div>
+                <div id="billsLogo" class="selected-team">
+                    <img id="Bills" class="team-logo" src="./images/Buffalo_Bills.png" alt="Bills Logo">
+                </div>
+            </div>
+        </div>
+        <!-- Hockey Team Selection Container -->
+        <div id="nhl" class="box">
+            <h1 class="sport-header">NHL</h1>
+            <div class="four-team-options-container">
+                <button class="team-option" onClick="handleTeamButtonClick(this, 'rangersLogo')">Rangers</button>
+                <button class="team-option" onClick="handleTeamButtonClick(this, 'islandersLogo')">Islanders</button>
+                <button class="team-option" onClick="handleTeamButtonClick(this, 'devilsLogo')">Devils</button>
+                <button class="team-option" onClick="handleTeamButtonClick(this, 'sabresLogo')">Sabres</button>
+            </div>
+            <!-- Team logo's initially hidden and revealed based on button click -->
+            <div class="selected-team-container">
+                <h2>Your Selection:</h2>
+                <div id="rangersLogo" class="selected-team">
+                    <img id="Rangers" class="team-logo" src="./images/New_York_Rangers.png" alt="Rangers Logo">
+                </div>
+                <div id="islandersLogo" class="selected-team">
+                    <img id="Islanders" class="team-logo" src="./images/New_York_Islanders.png" alt="Islanders Logo">
+                </div>
+                <div id="devilsLogo" class="selected-team">
+                    <img id="Devils" class="team-logo" src="./images/New_Jersey_Devils.svg" alt="Devils Logo">
+                </div>
+                <div id="sabresLogo" class="selected-team">
+                    <img id="Sabres" class="team-logo" src="./images/Buffalo_Sabres.png" alt="Sabres Logo">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Button to go back to homepage -->
+    <footer>
+        <hr />
+        <a href="javascript:history.back()">Go back</a>
+    </footer>
+</body>
+</html>

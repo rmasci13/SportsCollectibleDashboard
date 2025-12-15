@@ -1,0 +1,43 @@
+﻿@page
+@model ProjectMasciRobert.Pages.Collectibles.DetailsModel
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>TblCollectible</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.TblCollectible.CollectiblePlayer)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.TblCollectible.CollectiblePlayer)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.TblCollectible.CollectibleType)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.TblCollectible.CollectibleType)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.TblCollectible.CollectibleSport)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.TblCollectible.CollectibleSport)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.TblCollectible.CollectiblePrice)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.TblCollectible.CollectiblePrice)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-id="@Model.TblCollectible.CollectibleId">Edit</a> |
+    <a asp-page="./Index">Back to List</a>
+</div>

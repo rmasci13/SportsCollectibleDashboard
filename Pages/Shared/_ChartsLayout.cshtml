@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ProjectMasciRobert</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/ProjectMasciRobert.styles.css" asp-append-version="true" />
+	<link rel="stylesheet" href="~/css/CRUDstyles.css" asp-append-version="true" />
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+    <script src="~/js/charts.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container">
+                <!-- Home page navigation -->
+                <a class="navbar-brand" asp-area="" asp-page="/Index">Dashboard Home Page</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <!-- Nav link dropdown for all the CRUD Tables -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-dark dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                CRUD Tables
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" asp-area="" asp-page="/Collectibles/Index">Collectibles</a></li>
+                                <li><a class="dropdown-item" asp-area="" asp-page="/Customer/Index">Customers</a></li>
+                                <li><a class="dropdown-item" asp-area="" asp-page="/Shop/Index">Shops</a></li>
+                                <li><a class="dropdown-item" asp-area="" asp-page="/Transaction/Index">Transactions</a></li>
+                            </ul>
+                        </li>
+                        <!-- Link to navigate to the View -->
+                        <li class="nav-link text-dark dropdown"><a asp-area="" asp-page="/DataVisualization/MyViews/VwRecentPurchases">Recent Purchases</a></li>
+                        <!-- Nav link dropdown for all the Charts Pages -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-dark dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Charts
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item text-dark" href="/mostExpensiveSalesChart.html">Most Expensive Collectibles Ever Sold</a></li>
+                                <li><a class="dropdown-item" asp-area="" asp-page="/DataVisualization/MyProcedures/NumShopSales/NumShopSale">Number of Sales By Shop</a></li>
+                                <li><a class="dropdown-item" asp-area="" asp-page="/DataVisualization/MyProcedures/CustomerTotalPurchases/CustomerTotalPurchases">Customer's Spending Habits</a></li>
+                                <li><a class="dropdown-item" asp-area="" asp-page="/DataVisualization/MyProcedures/AveragePriceBySport/AveragePriceBySport">Average Collectible Price For Each Type By Sport</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container crud-container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="crud-footer-container">
+            Contact: rmasci2@pride.hofstra.edu
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

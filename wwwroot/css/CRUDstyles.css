@@ -1,0 +1,20 @@
+﻿body {
+    background-color: #F7F8FC;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+.crud-header {
+    background-color: grey;
+}
+
+.crud-container {
+    margin-bottom: 100px;
+}
+
+.crud-footer-container {
+    background-color: white;
+}

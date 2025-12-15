@@ -1,0 +1,59 @@
+﻿@page
+@model ProjectMasciRobert.Pages.DataVisualization.MyViews.VwRecentPurchasesModel
+@{
+	ViewData["Title"] = "Recent Purchases";
+    Layout = "~/Pages/Shared/_CRUDLayout.cshtml";
+}
+
+<h1>@ViewData["Title"]</h1>
+<p style="font-style:italic">This view displays the 5 most recent purchases made by buyers.</p>
+
+<table class="table table-hover table-striped table-bordered">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.VwRecentPurchase[0].TransactionDate)
+            </th>
+            <th>
+				@Html.DisplayNameFor(model => model.VwRecentPurchase[0].CustomerName)
+			</th>
+            <th>
+                @Html.DisplayNameFor(model => model.VwRecentPurchase[0].CollectiblePlayer)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VwRecentPurchase[0].CollectibleType)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VwRecentPurchase[0].CollectiblePrice)
+            </th>
+            <th>
+                @Html.DisplayNameFor(Model => Model.VwRecentPurchase[0].ShopName)
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.VwRecentPurchase)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.TransactionDate)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.CustomerName)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.CollectiblePlayer)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.CollectibleType)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.CollectiblePrice)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ShopName)
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

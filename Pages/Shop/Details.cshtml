@@ -1,0 +1,43 @@
+﻿@page
+@model ProjectMasciRobert.Pages.Shop.DetailsModel
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>TblShop</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.TblShop.ShopName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.TblShop.ShopName)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.TblShop.ShopAddress)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.TblShop.ShopAddress)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.TblShop.ShopCity)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.TblShop.ShopCity)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.TblShop.ShopState)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.TblShop.ShopState)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-id="@Model.TblShop.ShopId">Edit</a> |
+    <a asp-page="./Index">Back to List</a>
+</div>

@@ -1,0 +1,62 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<!-- Welcome Message -->
+<div class="text-center">
+    <h1 class="display-4">Welcome to the Sports Collectibles Dashboard!</h1>
+    <h5 style="font-style:italic">Feel free to explore through our site to discover some amazing sports collectibles on offer, the best shops around, and some of the biggest buyers active on the market!</h5>
+</div>
+<br />
+<br />
+<!-- Link to basic HTML page letting user customize the webpage with CSS and JS -->
+<div class="outer-container">
+    <div class="message-container">
+        <h3>Are you a New York sports fan?</h3>
+        <br />
+        <a id="html-link" href="~/NewYorkSportsFansCustomizer.html">Click Here</a>
+        <br />
+        <br />
+        <h3> to have some fun customizing a webpage with your favorite New York sports teams!</h3>
+    </div>
+</div>
+<br />
+<br />
+<div class="text-center">
+    <h2>Fan Favorite Collectibles:</h2>
+</div>
+<!-- Image integration showcasing some different collectibles -->
+<div class="d-flex">
+    <div class="flex-fill">
+        <div class="image-container">
+            <img src="./images/JudgeAutoBaseball.jpg" alt="Image of Baseball Autographed by New York Yankees Right Fielder Aaron Judge" />
+        </div>
+        <div class="text-container">
+            <h2>Aaron Judge Autographed Baseball</h2>
+            <br />
+            <h5>Grab this baseball signed by the AL's all-time Home Run champion!</h5>
+        </div>
+    </div>
+    <div class="flex-fill">
+        <div class="image-container">
+            <img src="./images/CMCHelmet.jpg" alt="Image of a Carolina Panthers Helmet Autographed by Running Back Christian McCaffrey" />
+        </div>
+        <div class="text-container">
+            <h2>Christian McCaffrey Autographed Carolina Panthers Helmet</h2>
+            <br />
+            <h5>Great for the Carolina Panthers fan in your life!</h5>
+        </div>
+    </div>
+    <div class="flex-fill">
+        <div class="image-container">
+            <img src="./images/MJRookie.jpg" alt="Image of PSA 10 Copy of Michael Jordan's 1986 Fleer Rookie Card'" />
+        </div>
+        <div class="text-container">
+            <h2>1986 Fleer Michael Jordan #57 PSA 10 Rookie Card</h2>
+            <br />
+            <h5>Last sold for $177,000!</h5>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,54 @@
+﻿@page
+@model ProjectMasciRobert.Pages.Shop.EditModel
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>TblShop</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="TblShop.ShopId" />
+            <div class="form-group">
+                
+                <label asp-for="TblShop.ShopName" class="control-label"></label>
+                <input asp-for="TblShop.ShopName" class="form-control" />
+                <span asp-validation-for="TblShop.ShopName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                
+                <label asp-for="TblShop.ShopAddress" class="control-label"></label>
+                <input asp-for="TblShop.ShopAddress" class="form-control" />
+                <span asp-validation-for="TblShop.ShopAddress" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                
+                <label asp-for="TblShop.ShopCity" class="control-label"></label>
+                <input asp-for="TblShop.ShopCity" class="form-control" />
+                <span asp-validation-for="TblShop.ShopCity" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                
+                <label asp-for="TblShop.ShopState" class="control-label"></label>
+                <input asp-for="TblShop.ShopState" class="form-control" />
+                <span asp-validation-for="TblShop.ShopState" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

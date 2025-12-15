@@ -1,0 +1,55 @@
+﻿@page
+@model ProjectMasciRobert.Pages.Collectibles.IndexModel
+
+@{
+    ViewData["Title"] = "Collectibles";
+	Layout = "~/Pages/Shared/_CRUDLayout.cshtml";
+}
+
+<h1>Collectibles</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+</p>
+<table class="table table-hover table-striped table-bordered">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.TblCollectible[0].CollectiblePlayer)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TblCollectible[0].CollectibleType)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TblCollectible[0].CollectibleSport)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TblCollectible[0].CollectiblePrice)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.TblCollectible) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.CollectiblePlayer)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CollectibleType)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CollectibleSport)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CollectiblePrice)
+            </td>
+            <td>
+                <a asp-page="./Edit" asp-route-id="@item.CollectibleId">Edit</a> |
+                <a asp-page="./Details" asp-route-id="@item.CollectibleId">Details</a> |
+                <a asp-page="./Delete" asp-route-id="@item.CollectibleId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

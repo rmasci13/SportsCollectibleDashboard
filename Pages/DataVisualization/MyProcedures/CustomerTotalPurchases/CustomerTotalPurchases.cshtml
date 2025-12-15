@@ -1,0 +1,21 @@
+﻿@page
+@model ProjectMasciRobert.Pages.DataVisualization.MyProcedures.CustomerTotalPurchases.CustomerTotalPurchasesModel
+@{
+	ViewData["Title"] = "Customer Total Purchases";
+	Layout = "~/Pages/Shared/_ChartsLayout.cshtml";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<div class="outer-container">
+	<div id="customer-total-purchase-chart-div">
+
+	</div>
+</div>
+
+<!-- Hidden div to store data for the chart -->
+<div id="customerTotalPurchaseData" style="display:none">
+@foreach (var item in Model.SpCustomerTotalPurchases)
+{
+	@($"[{item.NumPurchases}, {item.TotalPurchases}, '{item.CustomerName}'],")
+}

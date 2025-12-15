@@ -1,0 +1,21 @@
+﻿@page
+@model ProjectMasciRobert.Pages.DataVisualization.MyProcedures.NumShopSales.NumShopSaleModel
+@{
+	ViewData["Title"] = "Number of Sales By Each Shop";
+	Layout = "~/Pages/Shared/_ChartsLayout.cshtml";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<div class="outer-container">
+	<div id="num-shop-sale-chart-div">
+
+	</div>
+</div>
+
+<!-- Hidden div to store data for the chart -->
+<div id="numShopSaleData" style="display:none">
+@foreach (var item in Model.SpNumShopSale)
+{
+	@($"['{item.ShopName}', {item.NumSales}],")
+}
